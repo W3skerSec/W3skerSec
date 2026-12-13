@@ -18,8 +18,6 @@
 
 ```
   Segurança ofensiva e engenharia reversa.
-  Meu ambiente principal é Android — ARM64.
-  Termux nativo, sem proot, sem gambiarra.
 ```
 
 </div>
