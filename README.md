@@ -51,7 +51,7 @@
 
 <div align="center">
 
-![W3skerSec's GitHub activity graph](https://github-readme-activity-graph.vercel.app/graph?username=W3skerSec&bg_color=0d1117&color=00ff41&line=00ff41&point=ffffff&area=true&hide_border=true)
+![W3skerSec's GitHub stats](https://github-readme-stats.vercel.app/api?username=W3skerSec&show_icons=true&theme=dark&bg_color=0d1117&title_color=00ff41&icon_color=00ff41&text_color=ffffff&hide_border=true)
 
 </div>
 
