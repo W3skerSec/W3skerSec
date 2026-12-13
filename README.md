@@ -26,30 +26,11 @@
 
 ---
 
-### 🛠️ Projetos em destaque
-
-| Projeto | O que é |
-|---|---|
-| [**termux-ports**](https://github.com/W3skerSec/termux-ports) | Libs C/C++/Vala portadas e compiladas nativamente para Termux (ARM64/Android) — deps, build e `.deb` documentados. Sem TUR, sem gambiarra. |
-| [**termux-ai-wheels**](https://github.com/W3skerSec/termux-ai-wheels) | Repositório APT nativo e binários pré-compilados de IA para Termux (ARM64) — PyTorch, Scikit-Learn e Keras 3. |
-| [**termux-desktop**](https://github.com/W3skerSec/termux-desktop) | Ambiente desktop XFCE4 configurado para Termux no Android. |
-| [**hascat**](https://github.com/W3skerSec/hascat) | Hashcat nativo no Termux com GPU PowerVR via OpenCL 3.0 — sem root, sem proot. |
-| [**sqlite3-aarch64**](https://github.com/W3skerSec/sqlite3-aarch64) | SQLite3 compilado para aarch64/Termux. |
-| [**sqlite3-ai-dlc**](https://github.com/W3skerSec/sqlite3-ai-dlc) | Experimentos de IA com SQLite3 em Python. |
-| [**py-eye**](https://github.com/W3skerSec/py-eye) | Ferramenta em Python. |
-
----
-
 ### ⚙️ Stack
 
 <div align="center">
 
-![Android](https://img.shields.io/badge/Android-ARM64-00ff41?style=for-the-badge&logo=android&logoColor=0d1117&labelColor=0d1117)
 ![Termux](https://img.shields.io/badge/Termux-nativo-00ff41?style=for-the-badge&logo=gnubash&logoColor=0d1117&labelColor=0d1117)
-![Shell](https://img.shields.io/badge/Shell-00ff41?style=for-the-badge&logo=gnubash&logoColor=0d1117&labelColor=0d1117)
-![Python](https://img.shields.io/badge/Python-00ff41?style=for-the-badge&logo=python&logoColor=0d1117&labelColor=0d1117)
-![C](https://img.shields.io/badge/C%2FC%2B%2B-00ff41?style=for-the-badge&logo=c&logoColor=0d1117&labelColor=0d1117)
-![OpenCL](https://img.shields.io/badge/OpenCL-GPU-00ff41?style=for-the-badge&labelColor=0d1117)
 
 </div>
 
