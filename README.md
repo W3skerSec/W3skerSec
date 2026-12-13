@@ -58,5 +58,13 @@
 ---
 
 <div align="center">
+
+![Snake animation](https://raw.githubusercontent.com/W3skerSec/W3skerSec/output/github-contribution-grid-snake.svg)
+
+</div>
+
+---
+
+<div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=00ff41&height=80&section=footer" />
 </div>
